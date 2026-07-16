@@ -1,0 +1,38 @@
+{
+  "timezone": "America/Hermosillo",
+
+  "events": [
+    {
+      "title": "⏰ Wake Up",
+      "type": "daily",
+      "start": "06:30",
+      "end": "06:40"
+    },
+
+    {
+      "title": "💼 Work",
+      "days": [
+        "MO",
+        "TU",
+        "TH",
+        "FR",
+        "SA"
+      ],
+      "start": "07:00",
+      "end": "16:00"
+    },
+
+    {
+      "title": "🏋️ Workout",
+      "days": [
+        "MO",
+        "TU",
+        "TH",
+        "FR",
+        "SA"
+      ],
+      "start": "18:00",
+      "end": "19:15"
+    }
+  ]
+}
